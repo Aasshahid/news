@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime News App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+ 
+  
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Dimensional Shift: News Grid</h1>
+      <p class="subtitle">Bringing you the latest updates from another world.</p>
+    </header>
+    
+    <div class="filters">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Technology">Technology</button>
+      <button class="filter-btn" data-category="Business">Business</button>
+      <button class="filter-btn" data-category="Science">Science</button>
+    </div>
+    
+    <div class="news-grid" id="news-container">
+      <div class="news-card" data-category="Science">
+        <h3>Breakthrough in Fusion Energy</h3>
+        <p>Scientists have announced a major advance in sustained nuclear fusion, bringing the dream of clean, limitless energy one step closer to reality.</p>
+        <span class="news-category">Science</span>
+      </div>
+
+      <div class="news-card" data-category="Technology">
+        <h3>New Electric Car Model Unveiled</h3>
+        <p>A major automotive company has revealed its latest electric vehicle, featuring a record-breaking battery range and futuristic design.</p>
+        <span class="news-category">Technology</span>
+      </div>
+
+      <div class="news-card" data-category="Business">
+        <h3>Global Stock Markets React to Interest Rate Hike</h3>
+        <p>Following the central bank’s decision to raise interest rates, financial markets worldwide are experiencing significant volatility.</p>
+        <span class="news-category">Business</span>
+      </div>
+
+      <div class="news-card" data-category="Technology">
+        <h3>AI Chatbot Passes Medical Exam</h3>
+        <p>An advanced AI-powered chatbot successfully passed a comprehensive medical licensing exam, demonstrating its potential for revolutionizing the healthcare industry.</p>
+        <span class="news-category">Technology</span>
+      </div>
+      
+      <div class="news-card" data-category="Science">
+        <h3>Stunning Images from the James Webb Telescope</h3>
+        <p>NASA has released new, breathtaking images of distant galaxies captured by the James Webb Space Telescope.</p>
+        <span class="news-category">Science</span>
+      </div>
+
+      <div class="news-card" data-category="Business">
+        <h3>Tech Giants Announce Quarterly Earnings</h3>
+        <p>Top tech companies report strong earnings for the last quarter, with significant growth in cloud computing and digital advertising divisions.</p>
+        <span class="news-category">Business</span>
+      </div>
+    </div>
+  </div>
+
+
+   
+  <script src="script.js"></script>
+</body>
+</html>
